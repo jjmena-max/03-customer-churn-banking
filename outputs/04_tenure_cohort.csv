@@ -1,0 +1,6 @@
+tenure_bucket,customers,churn_rate_pct
+0_lt_1y,404,5.45
+1_1to3y,2166,5.03
+2_3to5y,2344,4.22
+3_5to10y,3546,3.53
+4_gte_10y,1540,3.38

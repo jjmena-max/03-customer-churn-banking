@@ -1,0 +1,16 @@
+country,segment,customers,churners,churn_rate_pct,avg_balance,book_usd_millions
+DE,Mass,1960,88,4.49,10962.0,21.49
+CA,Mass,1540,66,4.29,10779.0,16.6
+US,Mass,1469,63,4.29,10896.0,16.01
+UK,Mass,1295,59,4.56,10938.0,14.16
+ES,Mass,721,33,4.58,10890.0,7.85
+DE,Affluent,711,26,3.66,10446.0,7.43
+UK,Affluent,463,19,4.1,12881.0,5.96
+US,Affluent,598,19,3.18,11306.0,6.76
+CA,Affluent,513,13,2.53,11923.0,6.12
+ES,Affluent,249,9,3.61,11397.0,2.84
+US,Private,83,5,6.02,10243.0,0.85
+CA,Private,115,4,3.48,11427.0,1.31
+DE,Private,147,1,0.68,9279.0,1.36
+ES,Private,54,1,1.85,10115.0,0.55
+UK,Private,82,1,1.22,11194.0,0.92
